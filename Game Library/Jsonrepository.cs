@@ -1,7 +1,7 @@
 ﻿using GameLibrary;
 using System.Text.Json;
 
-namespace GameStats;
+namespace GameLibrary;
 
 /// <summary>Repository pattern: hides how records are stored.</summary>
 public class JsonRepository<T> : IRepository<T> where T : Entity

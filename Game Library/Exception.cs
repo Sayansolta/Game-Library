@@ -1,4 +1,4 @@
-﻿namespace GameStats;
+﻿namespace GameLibrary;
 
 public class DuplicatePlayerException : Exception
 {
